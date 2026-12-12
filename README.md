@@ -27,7 +27,7 @@ python main.py
 2. 点击 **Install** 按钮执行安装
 3. 点击 **Upgrade Pip** 按钮升级本地 pip
     
-    > ⚠️ 注意：程序调用系统 `python.exe` 的 pip，需要确保环境变量中 python 可用。安装输出会在控制台显示。
+    > 注意：程序调用系统 `python.exe` 的 pip，需要确保环境变量中 python 可用。安装输出会在控制台显示。
 
 ## 已知注意事项
 
