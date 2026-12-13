@@ -42,18 +42,20 @@ python main.py
 
 ## 已知注意事项
 
-1. 仅适配 Windows，MacOS / Linux 版本会在之后的正式版 v0.1 推出
-2. 安装进度只会输出在终端，GUI 界面不会展示进度条
-3. 请勿在输入框中输入恶意指令
-4. 异常捕获仅捕获调用异常，pip 本身的报错会直接打印控制台，不会弹窗提示
+1. 安装进度只会输出在终端，GUI 界面不会展示进度条
+2. 请勿在输入框中输入恶意指令
+3. 异常捕获仅捕获调用异常，pip 本身的报错会直接打印控制台，不会弹窗提示
 
 ## 下载使用（普通用户）
 
 从 [Releases](../../releases) 下载对应文件（当前为 Beta 预览版，仅 Windows）：
 
-- `AniPackage-Beta0.1-Windows-Installer.exe` - Windows 安装版
-- `AniPackage-Beta0.1-Windows-Portable.exe` - Windows 绿色版，无需安装
+- `AniPackage-v0.1-Windows-Installer.exe` - Windows 安装版
+- `AniPackage-v0.1-Windows-Portable.exe` - Windows 绿色版，无需安装
+- `AniPackage-v0.1-MacOS.dmg` - MacOS 安装版
+- `AniPackage-v0.1-LinuxOrMacOS.zip` - Linux / MacOS 绿色版，无需安装
 - `InstallDependencies.bat` - Windows 一键安装依赖
+- `install_dependencies.sh` - Linux / MacOS 一键安装依赖
 
 ## 许可证
 
@@ -100,18 +102,20 @@ python main.py
 
 ## Known Limitations
 
-1. Windows only — macOS / Linux versions are planned for the upcoming v0.1 stable release
-2. Installation progress is only shown in the terminal; the GUI does not display a progress bar
-3. Do not enter malicious commands in the input box
-4. Only call exceptions are caught — errors from pip itself are printed directly to the console without a popup
+1. Installation progress is only shown in the terminal; the GUI does not display a progress bar
+2. Do not enter malicious commands in the input box
+3. Only call exceptions are caught — errors from pip itself are printed directly to the console without a popup
 
 ## Download & Use (Regular Users)
 
 Download the appropriate file from [Releases](../../releases) (currently a Beta pre-release, Windows only):
 
-- `AniPackage-Beta0.1-Windows-Installer.exe` — Windows installer
-- `AniPackage-Beta0.1-Windows-Portable.exe` — Windows portable build, no installation required
-- `InstallDependencies.bat` — one-click dependency installer for Windows
+- `AniPackage-v0.1-Windows-Installer.exe` — Windows installer
+- `AniPackage-v0.1-Windows-Portable.exe` — Windows portable build, no installation required
+- `AniPackage-v0.1-MacOS.dmg` - MacOS installer
+- `AniPackage-v0.1-LinuxOrMacOS.zip` - Linux / MacOS portable build, no installation required
+- `InstallDependencies.bat` - one-click dependency installer for Windows
+- `install_dependencies.sh` - one-click dependency installer for MacOS and Linux 
 
 ## License
 
