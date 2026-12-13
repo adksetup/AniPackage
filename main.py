@@ -35,14 +35,14 @@ class AniPackage:
     def inst_func(self) -> None:
         try:
             # Run Pip Install
-            cmd(f'python.exe -m pip install {self.pkg_entry.get()}', shell=True)
+            cmd(f'python -m pip install {self.pkg_entry.get()}', shell=True)
         except Exception as error1:
             cprint(f'Error: {error1}', 'red')
             
     def upgrade_pip_func(self) -> None:
         try:
             # Run Pip Upgrade
-            cmd('python.exe -m pip install --upgrade pip', shell=True)
+            cmd('python -m pip install --upgrade pip', shell=True)
         except Exception as error2:
             cprint(f'Error: {error2}', 'red')
             
