@@ -38,7 +38,7 @@ python main.py
 2. 点击 **Install** 按钮执行安装
 3. 点击 **Upgrade Pip** 按钮升级本地 pip
 
-    > 注意：程序调用系统 `python.exe` 的 pip，需要确保环境变量中 python 可用。安装输出会在控制台显示。
+    > 注意：程序调用系统 `python` 的 pip，需要确保环境变量中 python 可用。安装输出会在控制台显示。
 
 ## 已知注意事项
 
@@ -48,7 +48,7 @@ python main.py
 
 ## 下载使用（普通用户）
 
-从 [Releases](../../releases) 下载对应文件（当前为 Beta 预览版，仅 Windows）：
+从 [Releases](../../releases) 下载对应文件（v0.1 正式版，支持 Windows / macOS / Linux）：
 
 - `AniPackage-v0.1-Windows-Installer.exe` - Windows 安装版
 - `AniPackage-v0.1-Windows-Portable.exe` - Windows 绿色版，无需安装
@@ -98,7 +98,7 @@ python main.py
 2. Click the **Install** button to install it
 3. Click the **Upgrade Pip** button to upgrade your local pip
 
-    > Note: The program calls the pip of the system `python.exe` — make sure Python is available in your PATH. Installation output is shown in the console.
+    > Note: The program calls the pip of the system `python` — make sure Python is available in your PATH. Installation output is shown in the console.
 
 ## Known Limitations
 
@@ -108,7 +108,7 @@ python main.py
 
 ## Download & Use (Regular Users)
 
-Download the appropriate file from [Releases](../../releases) (currently a Beta pre-release, Windows only):
+Download the appropriate file from [Releases](../../releases) (v0.1 stable, available for Windows / macOS / Linux):
 
 - `AniPackage-v0.1-Windows-Installer.exe` — Windows installer
 - `AniPackage-v0.1-Windows-Portable.exe` — Windows portable build, no installation required
